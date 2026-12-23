@@ -1,3 +1,5 @@
+
+//My first Script
 async function printPosts() {
   try {
     // 1. fetch the posts
