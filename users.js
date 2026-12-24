@@ -11,10 +11,9 @@ async function printUsers() {
 
     // 3. read the JSON
     const users = await response.json();
-    console.log(users[0]);
 
     // 4. print the first 3 users
-    users.slice(0, 5).forEach((users) => console.log(users.username));
+    users.slice(0, 3).forEach((users) => console.log(users.name));
   } catch (error) {
     console.error("Something went wrong:", error.message);
   }
