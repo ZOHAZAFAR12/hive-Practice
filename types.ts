@@ -32,7 +32,6 @@ function greet(name: string){
 }
 console.log(greet("Zoha"));
 
-
 function describeClient(client: Client):string{
     if(client.isActive){
         return client.name+ " is Active";
